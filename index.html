@@ -35,6 +35,9 @@ main{max-width:1120px;margin:0 auto;padding:40px 32px 24px}
 .item figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .btn{display:inline-block;font-weight:600;font-size:16px;text-decoration:none;padding:13px 22px;border-radius:9px;min-height:44px;background:var(--purple);color:#fff}
 .btn:hover{background:var(--deep)}
+.btn.sec{background:var(--tint);color:var(--deep);border:1px solid var(--rule)}
+.btn.sec:hover{background:#EAE2F3}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .note{font-size:14px;color:var(--muted);margin:10px 0 0}
 footer{max-width:1120px;margin:0 auto;padding:22px 32px 48px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
 @media(max-width:820px){.band .in{grid-template-columns:minmax(0,1fr);gap:22px;padding:32px 20px}.band img{width:120px;height:150px}.band h1{font-size:34px}
@@ -65,7 +68,10 @@ footer{max-width:1120px;margin:0 auto;padding:22px 32px 48px;font-size:14px;colo
         <li>Enter as the Chief AI Officer, Registrar, Vice-Chancellor, IQAC Director or auditor.</li>
         <li>Try the walkthrough, council minutes, NAAC readiness and data intake with rollback.</li>
       </ul>
-      <a class="btn" href="console/">Open the live console</a>
+      <div class="btn-row">
+        <a class="btn" href="console/" target="_blank" rel="noopener">Open the live console</a>
+        <a class="btn sec" href="manual/" target="_blank" rel="noopener">Volume 2: operating manual</a>
+      </div>
       <p class="note">The first start takes about 10 to 25 seconds while the browser loads Python.</p>
     </div>
     <figure><img src="assets/console.jpg" alt="The console's home screen: what needs a decision, and each school at a glance"><figcaption>Home screen, signed in as the Chief AI Officer.</figcaption></figure>
@@ -79,7 +85,7 @@ footer{max-width:1120px;margin:0 auto;padding:22px 32px 48px;font-size:14px;colo
         <li>An opportunity atlas of the University, domain by domain.</li>
         <li>Twenty-five chapters, fourteen diagrams and a dated fact register.</li>
       </ul>
-      <a class="btn" href="dossier/">Read the dossier</a>
+      <a class="btn" href="dossier/" target="_blank" rel="noopener">Read the dossier</a>
     </div>
     <figure><img src="assets/dossier.jpg" alt="Diagram: one office turns campus data into accreditation, rankings and plans"><figcaption>Figure 22.1, the proposed operating model.</figcaption></figure>
   </section>

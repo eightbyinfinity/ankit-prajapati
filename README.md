@@ -1,9 +1,10 @@
 # Ankit Prajapati, application portfolio
 
-Static site for GitHub Pages. Three pages:
+Static site for GitHub Pages (`https://eightbyinfinity.github.io/ankit-prajapati/`):
 
-- `index.html`: the portfolio landing page.
-- `console/`: the Statutory Executive Console 14.4, running fully in the visitor's browser (Python in WebAssembly, sample records, nothing stored on any server).
-- `dossier/`: the Leadership Readiness Dossier.
+- `index.html`: portfolio landing page.
+- `console/`: Statutory Executive Console 14.4 (runs locally in browser, sample records only).
+- `dossier/`: Leadership Readiness Dossier (25 chapters).
+- `manual/`: Volume 2 public Operating Manual (Parts A-G + Appendices A-E, English & Gujarati) with `fonts/`, `shots/` (32 screenshots), and `video/` (V1-V4 EN & GU MP4 + SRT walkthroughs). Part H is excluded.
 
-All pages carry `noindex`, so search engines do not list them. Everything the pages need is in this folder; nothing loads from outside except the Inter font on the landing page.
+All pages carry `noindex`.
