@@ -386,7 +386,7 @@ function renderShell() {
     langSel,
     u.must_change ? null : h("button", { class: "bar-btn help-btn", type: "button", "aria-label": t("Help"), title: t("Help"), onclick: openHelp }, icon("help", 18)),
     themeBtn,
-    h("a", { class: "bar-btn", href: "#/account", title: t("Your account") }, icon("user", 18), h("span", { class: "user-label" }, u.post ? u.post.short : u.display_name.split(",")[0])));
+    h("a", { class: "bar-btn", href: "#/account", title: t("Your account") }, icon("user", 18), h("span", { class: "user-label" }, u.role === "caio" ? "IE & DG (CAIO)" : (u.post ? u.post.short : u.display_name.split(",")[0]))));
   shellEl = h("div", {},
     h("a", { class: "skip", href: "#main", onclick: (e) => { e.preventDefault(); mainEl.focus(); } }, t("Skip to content")),
     header,
@@ -486,8 +486,8 @@ function buildMenuTree(u, menu, scope) {
   });
   const foot = h("div", { class: "menu-foot" },
     footAlert,
-    h("strong", {}, u.post ? u.post.title : u.role_label),
-    h("span", {}, u.role === "caio" ? t("Custodian of the university's data. May assign work to any post.") : u.role_label));
+    h("strong", {}, u.role === "caio" ? "Head, Institutional Effectiveness & Digital Governance" : (u.post ? u.post.title : u.role_label)),
+    h("span", {}, u.role === "caio" ? t("Prototype desk key: Chief AI Officer · Data custodian across every office.") : u.role_label));
   clear(menuEl).append(railRow, h("ul", { class: "m-list" }, entries.map((e) => e.li)), foot);
   return { userKey: `${u.login}|${menu.length}`, entries, footAlert, railBtn, railLabel };
 }
