@@ -717,7 +717,7 @@ setInterval(async () => {
     if (!res.ok) return;
     const { v } = await res.json();
     if (lastChange !== null && v !== lastChange) {
-      const busy = document.querySelector(".drawer, dialog[open]") || ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName);
+      const busy = document.querySelector(".drawer, dialog[open], .intake-page, .wb-item[aria-selected='true']") || ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName);
       if (busy) return;                                    // try again at the next tick; the change is still new
       route({ keepScroll: true });
     }
