@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:09,400
+Enter the console as the Head, Institutional Effectiveness and Digital Governance.
+
+2
+00:00:09,400 --> 00:00:21,266
+Governance › Sittings: the councils' calendar.
+
+3
+00:00:21,266 --> 00:00:26,000
+Select Issue a sitting notice.
+
+4
+00:00:26,000 --> 00:00:32,900
+Academic Council, a date and the agenda; then Issue notice.
+
+5
+00:00:32,900 --> 00:00:37,500
+On the sitting's page, select Certify attendance.
+
+6
+00:00:37,500 --> 00:00:44,566
+Fourteen of twenty members present: quorum met, the sitting is held.
+
+7
+00:00:44,566 --> 00:00:55,800
+Select Draft the minutes. The draft is built from attendance, agenda and notes.
+
+8
+00:00:55,800 --> 00:01:04,700
+Add the secretary's notes, then Prepare the draft.
+
+9
+00:01:04,700 --> 00:01:13,433
+The chip says who drafted it: Template when AI is off, Claude when it is on.
+
+10
+00:01:13,433 --> 00:01:23,100
+Not satisfied? Discard. The ledger notes the discarded draft too.
+
+11
+00:01:23,100 --> 00:01:33,000
+Quality and accreditation › NAAC › Annual AQAR for the year in the ribbon.
+
+12
+00:01:33,000 --> 00:01:37,566
+Filter to Part C: plan of action.
+
+13
+00:01:37,566 --> 00:01:42,833
+Open the Plan of action chalked out by IQAC for the next year.
+
+14
+00:01:42,833 --> 00:01:52,300
+Select Draft with the copilot: built from the year's duties, directives and sittings.
+
+15
+00:01:52,300 --> 00:02:02,800
+Edit the draft in place: the officer's words replace the template's.
+
+16
+00:02:02,800 --> 00:02:11,500
+Approve and save the text. The ledger records you, your edits and the drafter.
+
+17
+00:02:11,500 --> 00:02:22,366
+SSR and DVV, Executive summary: the narrative officers write themselves.
+
+18
+00:02:22,366 --> 00:02:31,633
+Each saved version is fingerprinted in the ledger.
+
+19
+00:02:31,633 --> 00:02:42,666
+Data custody › AI drafts: filter to Edited, then approved.
+
+20
+00:02:42,666 --> 00:02:52,033
+Made with, left the campus, details redacted, review time and ledger entry.
+
+21
+00:02:52,033 --> 00:03:00,600
+Filter to Rejected: the discarded minutes are kept here with the reason.
+
+22
+00:03:00,600 --> 00:03:11,800
+No draft is used until an officer approves it, and every decision is in the ledger.

@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:08,800
+Enter as Head, Institutional Effectiveness, the data-custodian desk.
+
+2
+00:00:08,800 --> 00:00:19,133
+Open Compliance, then Statutory calendar: every recurring duty by due date.
+
+3
+00:00:19,133 --> 00:00:28,133
+Set the category to Accreditation: the AQAR and IQAC meetings.
+
+4
+00:00:28,133 --> 00:00:36,900
+Open the AQAR duty: due date, owner, source rule and how to record it done.
+
+5
+00:00:36,900 --> 00:00:45,000
+Add a note and select Mark as done; the duty moves to its next date.
+
+6
+00:00:45,000 --> 00:00:54,500
+Set the category to Student welfare: anti-ragging, POSH IC and SGRC reports.
+
+7
+00:00:54,500 --> 00:01:03,000
+Open the Internal Committee report: due to the employer and District Officer.
+
+8
+00:01:03,000 --> 00:01:14,500
+Set the category to Rankings and returns: NIRF, AISHE and self-disclosure.
+
+9
+00:01:14,500 --> 00:01:23,866
+Open Year plan: twelve months, July to June, with today marked.
+
+10
+00:01:23,866 --> 00:01:32,600
+Select January to list its dated obligations in order.
+
+11
+00:01:32,600 --> 00:01:40,566
+Select June to see the year-end grievance and governance work.
+
+12
+00:01:40,566 --> 00:01:49,300
+Open Governance, Statutory bodies: members, quorum rule and sittings.
+
+13
+00:01:49,300 --> 00:01:57,166
+Open the Academic Council: quorum and every sitting with its state.
+
+14
+00:01:57,166 --> 00:02:05,666
+Open Committees: mandatory committees, when each last met and days since.
+
+15
+00:02:05,666 --> 00:02:15,200
+Open the POSH Internal Committee: purpose, rule and members by role.
+
+16
+00:02:15,200 --> 00:02:24,933
+Tick that a report was adopted and select Record meeting.
+
+17
+00:02:24,933 --> 00:02:33,266
+Open the Students' Grievance Redressal Committee required by the UGC 2023 rules.
+
+18
+00:02:33,266 --> 00:02:45,400
+Open Agenda proposals for the Faculty of Technology and select Propose an item.
+
+19
+00:02:45,400 --> 00:02:52,133
+Choose the Academic Council, write the item and why, then send it to the Registrar.
+
+20
+00:02:52,133 --> 00:03:01,533
+Open Records, Dispatch and select Add record for the outward notice.
+
+21
+00:03:01,533 --> 00:03:10,066
+Enter the reference, addressee, direction, date and mode, then save.
+
+22
+00:03:10,066 --> 00:03:18,100
+Open the letter and select Mark as dispatched; the ledger seals the change.
