@@ -6,7 +6,7 @@ import { t as tr } from "../i18n.js";
 import { api, closeDrawer, dataTable, drawer, dueChip, empty, field, figures, fmtDate, fmtTime, h, hashText, icon, meter, pageHead, tabNav, toast } from "../ui.js";
 import { stackedBars, STATE } from "../charts.js";
 import { openDispatch } from "./dispatch.js";
-import { inspectorPane, queuePane, workbench } from "../kit.js";
+import { inspectorPane, queuePane, workbench, strip } from "../kit.js";
 
 const STATE_LABEL = { assigned: "Assigned", in_progress: "In progress", reported: "Being verified", verified: "Ready to close", closed: "Closed",
   returned: "Returned for changes", withdrawn: "Withdrawn" };
